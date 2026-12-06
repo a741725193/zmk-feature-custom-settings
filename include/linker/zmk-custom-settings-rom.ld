@@ -11,5 +11,6 @@
  * zmk-custom-settings.ld. */
 
 #include <zephyr/linker/linker-defs.h>
+#include <zephyr/linker/iterable_sections.h>
 
 ITERABLE_SECTION_ROM(zmk_custom_setting, 4)
