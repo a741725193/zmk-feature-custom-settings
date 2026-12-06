@@ -9,5 +9,6 @@
  * simplification P4 - see zmk-custom-settings-rom.ld. */
 
 #include <zephyr/linker/linker-defs.h>
+#include <zephyr/linker/iterable_sections.h>
 
 ITERABLE_SECTION_RAM(zmk_custom_setting_keyspace, 4)
