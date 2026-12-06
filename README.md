@@ -1,3 +1,15 @@
+> **ZMK v0.3 / Zephyr 3.5 compatibility branch**
+>
+> This branch is upstream `main` plus the minimum changes needed to build against
+> ZMK `v0.3-branch+dya` (Zephyr 3.5):
+>
+> - Drop `configdefault MAIN_STACK_SIZE`, which Zephyr 3.5's kconfiglib cannot parse.
+>   The consuming keyboard config sets `CONFIG_MAIN_STACK_SIZE=2048` instead.
+> - Place the const setting descriptors and keyspace iterable sections in
+>   `DATA_SECTIONS` instead of `ROM_SECTIONS` (not available in Zephyr 3.5).
+> - Include `<zephyr/linker/iterable_sections.h>` from the linker snippets.
+>
+> Used by <https://github.com/a741725193/zmk-sofle-dongle>.
 # ZMK Custom Settings
 
 ![ZMK Version](https://img.shields.io/badge/ZMK-master-blue)
